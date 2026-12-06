@@ -12,6 +12,7 @@ json_entries = {(e["crystal"], e["label"]): e for e in json.load(open(J))["entri
 KLIMES = "Klimeš et al., J. Chem. Phys. 143, 102816 (2015)"
 HARL = "Harl, Schimka, Kresse, Phys. Rev. B 81, 115126 (2010)"
 OWN = "measured value minus zero-point and thermal expansion from quasi-harmonic PBE-D3(BJ) phonons (CP2K)"
+OWN_RVV10 = "measured value minus zero-point and thermal expansion from quasi-harmonic r2SCAN+rVV10 phonons (CP2K)"
 name_of = {"PbO_litharge": "PbO_litharge", "black_p": "black_P", "h_bn": "h-BN"}
 rows = list(csv.DictReader(open(EVEN)))
 shutil.rmtree(f"{REPO}/crystals"); os.makedirs(f"{REPO}/crystals")
@@ -34,14 +35,13 @@ for r in rows:
     cutoff = str(int(float(re.search(r"^\s*CUTOFF\s+(\S+)", inp, re.M).group(1))))
     e = json_entries.get((cr, r["label"]))
     static = r["experiment_static"]
-    if static == "-": source = "no corrected value"
-    elif cr in ("Ne", "Ar", "Kr", "BP"): source = KLIMES
+    if cr in ("Ne", "Ar", "Kr", "BP"): source = KLIMES
     elif cr in ("Si", "SiC"): source = HARL
+    elif cr == "AlSb": source = OWN_RVV10
     else: source = OWN
     out.append(dict(crystal=name, lattice_parameter=r["label"], structure=structure[(cr, r["label"])], k_mesh=kmesh, cutoff_Ry=cutoff,
                     RPA_A=r["rpa"], experiment_A=r["experiment"], experiment_without_zero_point_and_thermal_expansion_A=static,
-                    deviation_percent=r["deviation_percent"] if static != "-" else "",
-                    deviation_from_measured_percent=r["deviation_percent"] if static == "-" else "",
+                    deviation_percent=r["deviation_percent"],
                     source_of_corrected_value=source))
     t = open(f"{REPO}/crystals/{name}/{name}.out").read()  # last values of the cell optimisation; CP2K tests the one with constraint
     out[-1]["final_pressure_deviation_with_space_group_constraint_bar"] = f"{float(re.findall(r'Pressure deviation with constraint \[bar\]\s+(\S+)', t)[-1]):.1f}"

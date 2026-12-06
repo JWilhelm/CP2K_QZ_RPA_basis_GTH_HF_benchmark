@@ -4,19 +4,17 @@ This repository holds the calculations behind the CP2K data files `data/BASIS_QZ
 
 ## Result
 
-The RPA lattice parameters deviate by 0.51 % on average from experiment with zero-point vibration and thermal expansion removed (mean absolute deviation over 55 lattice parameters; 0.38 % over the 38 cubic and 0.79 % over the 17 non-cubic ones). The largest deviations are PbO *c* −1.62 %, PbO *a* +1.51 %, PbI₂ *c* +1.50 %, PtS₂ *c* +1.46 % and Xe +1.05 %.
+The RPA lattice parameters deviate by 0.51 % on average from experiment with zero-point vibration and thermal expansion removed (mean absolute deviation over all 57 lattice parameters; 0.39 % over the 40 cubic and 0.79 % over the 17 non-cubic ones). The largest deviations are PbO *c* −1.62 %, PbO *a* +1.51 %, PbI₂ *c* +1.50 %, PtS₂ *c* +1.46 % and Xe +1.05 %.
 
 ![Deviation of the RPA lattice parameters from experiment without zero-point vibration and thermal expansion](figure/rpa_lattice_constant_deviation.png)
 
 The 48 crystals are 40 cubic crystals and 8 non-cubic ones: PbI₂, PtS₂, SnS₂, SnSe₂, ZrSe₂ and h-BN (*a*, *c* each), black phosphorus (*a*, *b*, *c*) and PbO litharge (*a*, *c*).
 
-Two lattice parameters are not part of the mean because no experimental value without zero-point vibration and thermal expansion exists for them yet. Their deviation from the measured value is AlSb +0.38 % and Mg₂Si −0.97 %.
-
-Mean absolute deviation of other methods from the same experimental values, each over those of the 55 lattice parameters for which the method has a value (number in brackets):
+Mean absolute deviation of other methods from the same experimental values, each over those of the 57 lattice parameters for which the method has a value (number in brackets):
 
 | Method | Mean absolute deviation (%) |
 |---|---|
-| RPA, this work (55) | 0.51 |
+| RPA, this work (57) | 0.51 |
 | PAW RPA, literature (14) | 0.58 |
 | r2SCAN+rVV10 (52) | 0.88 |
 | r2SCAN-D4 (52) | 0.94 |
@@ -24,7 +22,7 @@ Mean absolute deviation of other methods from the same experimental values, each
 | PBE-D3 (51) | 1.49 |
 | r2SCAN (51) | 1.83 |
 
-The DFT values are CP2K cell optimisations with the UZH TZV2P-MOLOPT basis sets (r2SCAN functionals with the SCAN pseudopotentials). There are no DFT values for Si, SiC and BP, and none for LiH with PBE-D3 and r2SCAN.
+The DFT values are CP2K cell optimisations with the UZH TZV2P-MOLOPT basis sets (r2SCAN functionals with the SCAN pseudopotentials). There are no DFT values for Si, SiC, BP, AlSb and Mg₂Si, and none for LiH with PBE-D3 and r2SCAN.
 
 The 48 crystals are all crystals of a running series whose RPA cell optimisation has converged by the CP2K criterion as of 6 Dec 2026. Still running or not converged by the CP2K criterion, and therefore not included: Bi₂Se₃, Bi₂Te₃, C (diamond), ScF₃, c-BN, MgO, PdO, ice XI, brucite, XeF₂, InSe, BiI₃, GaS, GaSe, MoS₂, MoSe₂, MoTe₂, WS₂, WSe₂, RuS₂, CO₂, α-quartz, KTaO₃, BaZrO₃, BaHfO₃, MoO₃.
 
@@ -38,7 +36,6 @@ The 48 crystals are all crystals of a running series whose RPA cell optimisation
 - `experiment_A`: measured lattice parameter in Å.
 - `experiment_without_zero_point_and_thermal_expansion_A`: measured lattice parameter with zero-point vibration and thermal expansion removed, in Å.
 - `deviation_percent`: deviation of the RPA value from the experimental value without zero-point vibration and thermal expansion.
-- `deviation_from_measured_percent`: deviation of the RPA value from the measured value, only for the three lattice parameters without a corrected value.
 - `source_of_corrected_value`: where the experimental value without zero-point vibration and thermal expansion comes from.
 - `final_pressure_deviation_with_space_group_constraint_bar`: the value CP2K tests against `PRESSURE_TOLERANCE` 10 bar in the last step; at most 6.7 bar for all 48 crystals.
 - `final_pressure_deviation_without_constraint_bar`: the same pressure deviation of the last step without the space group constraint.
@@ -74,4 +71,5 @@ The calculations were done before the files got their final names. The numbers a
 
 - Ne, Ar, Kr, BP: Klimeš et al., J. Chem. Phys. 143, 102816 (2015).
 - Si, SiC: Harl, Schimka, Kresse, Phys. Rev. B 81, 115126 (2010).
+- AlSb: measured lattice parameter minus zero-point and thermal expansion from quasi-harmonic r2SCAN+rVV10 phonon calculations with CP2K (this work).
 - All others: measured lattice parameter minus zero-point and thermal expansion from quasi-harmonic PBE-D3(BJ) phonon calculations with CP2K (this work).
