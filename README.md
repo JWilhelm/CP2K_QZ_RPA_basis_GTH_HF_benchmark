@@ -4,25 +4,25 @@ This repository holds the calculations behind the CP2K data files `data/BASIS_QZ
 
 ## Result
 
-The RPA lattice parameters deviate by 0.51 % on average from experiment with zero-point vibration and thermal expansion removed (mean absolute deviation over 54 lattice parameters; 0.38 % over the 38 cubic and 0.79 % over the 16 non-cubic ones). The largest deviations are PbO *c* −1.62 %, PbO *a* +1.51 %, PbI₂ *c* +1.50 %, PtS₂ *c* +1.46 % and Xe +1.05 %.
+The RPA lattice parameters deviate by 0.51 % on average from experiment with zero-point vibration and thermal expansion removed (mean absolute deviation over 55 lattice parameters; 0.38 % over the 38 cubic and 0.79 % over the 17 non-cubic ones). The largest deviations are PbO *c* −1.62 %, PbO *a* +1.51 %, PbI₂ *c* +1.50 %, PtS₂ *c* +1.46 % and Xe +1.05 %.
 
 ![Deviation of the RPA lattice parameters from experiment without zero-point vibration and thermal expansion](figure/rpa_lattice_constant_deviation.png)
 
 The 48 crystals are 40 cubic crystals and 8 non-cubic ones: PbI₂, PtS₂, SnS₂, SnSe₂, ZrSe₂ and h-BN (*a*, *c* each), black phosphorus (*a*, *b*, *c*) and PbO litharge (*a*, *c*).
 
-Three lattice parameters are not part of the mean because no experimental value without zero-point vibration and thermal expansion exists for them. Their deviation from the measured value is AlSb +0.38 %, Mg₂Si −0.97 % and SnSe₂ *c* −0.60 %.
+Two lattice parameters are not part of the mean because no experimental value without zero-point vibration and thermal expansion exists for them yet. Their deviation from the measured value is AlSb +0.38 % and Mg₂Si −0.97 %.
 
-Mean absolute deviation of other methods from the same experimental values, each over those of the 54 lattice parameters for which the method has a value (number in brackets):
+Mean absolute deviation of other methods from the same experimental values, each over those of the 55 lattice parameters for which the method has a value (number in brackets):
 
 | Method | Mean absolute deviation (%) |
 |---|---|
-| RPA, this work (54) | 0.51 |
+| RPA, this work (55) | 0.51 |
 | PAW RPA, literature (14) | 0.58 |
-| r2SCAN+rVV10 (51) | 0.85 |
-| r2SCAN-D4 (51) | 0.92 |
-| rev-vdW-DF2 (51) | 1.34 |
-| PBE-D3 (50) | 1.45 |
-| r2SCAN (50) | 1.74 |
+| r2SCAN+rVV10 (52) | 0.88 |
+| r2SCAN-D4 (52) | 0.94 |
+| rev-vdW-DF2 (52) | 1.34 |
+| PBE-D3 (51) | 1.49 |
+| r2SCAN (51) | 1.83 |
 
 The DFT values are CP2K cell optimisations with the UZH TZV2P-MOLOPT basis sets (r2SCAN functionals with the SCAN pseudopotentials). There are no DFT values for Si, SiC and BP, and none for LiH with PBE-D3 and r2SCAN.
 

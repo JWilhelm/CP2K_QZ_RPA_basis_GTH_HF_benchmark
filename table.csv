@@ -41,7 +41,7 @@ SiC,a,zincblende,6x6x6,1000,4.35950,4.358,4.346,+0.31,,"Harl, Schimka, Kresse, P
 SnS2,a,hexagonal layered,8x8x4,1000,3.65593,3.6380,3.6255,+0.84,,measured value minus zero-point and thermal expansion from quasi-harmonic PBE-D3(BJ) phonons (CP2K),4.9,8.5
 SnS2,c,hexagonal layered,8x8x4,1000,5.85747,5.8800,5.8552,+0.04,,measured value minus zero-point and thermal expansion from quasi-harmonic PBE-D3(BJ) phonons (CP2K),4.9,8.5
 SnSe2,a,hexagonal layered,8x8x4,1000,3.81872,3.8108,3.7970,+0.57,,measured value minus zero-point and thermal expansion from quasi-harmonic PBE-D3(BJ) phonons (CP2K),-4.3,7.4
-SnSe2,c,hexagonal layered,8x8x4,1000,6.10405,6.1410,-,,-0.60,no corrected value,-4.3,7.4
+SnSe2,c,hexagonal layered,8x8x4,1000,6.10405,6.1410,6.1473,-0.70,,measured value minus zero-point and thermal expansion from quasi-harmonic PBE-D3(BJ) phonons (CP2K),-4.3,7.4
 SrO,a,rocksalt,8x8x8,1000,5.15807,5.1600,5.1347,+0.46,,measured value minus zero-point and thermal expansion from quasi-harmonic PBE-D3(BJ) phonons (CP2K),3.2,3.2
 SrTiO3,a,perovskite,6x6x6,1000,3.91634,3.9050,3.8912,+0.65,,measured value minus zero-point and thermal expansion from quasi-harmonic PBE-D3(BJ) phonons (CP2K),-1.4,-1.4
 TlBr,a,CsCl,6x6x6,1000,3.95905,3.9860,3.9761,-0.43,,measured value minus zero-point and thermal expansion from quasi-harmonic PBE-D3(BJ) phonons (CP2K),0.2,0.2
