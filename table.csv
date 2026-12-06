@@ -1,20 +1,58 @@
-crystal,structure,k_mesh,cutoff_Ry,a_RPA_A,a_measured_A,zero_point_expansion_A,thermal_expansion_A,a_exp_static_A,deviation_from_static_percent,deviation_from_measured_percent,source_of_static_value
-Ne,fcc,8x8x8,1000,4.31506,4.4600,,,4.30,0.35,-3.25,"Klimeš et al., J. Chem. Phys. 143, 102816 (2015)"
-Ar,fcc,8x8x8,1000,5.29346,5.3100,,,5.25,0.83,-0.31,"Klimeš et al., J. Chem. Phys. 143, 102816 (2015)"
-Kr,fcc,6x6x6,1000,5.66932,5.6400,,,5.63,0.7,0.52,"Klimeš et al., J. Chem. Phys. 143, 102816 (2015)"
-Xe,fcc,6x6x6,1000,6.17112,6.1300,0.0233,0.0001,6.1067,1.05,0.67,"measured value minus zero-point and thermal expansion from quasi-harmonic PBE-D3(BJ) phonons (CP2K, this work)"
-LiH,rocksalt,10x10x10,1000,3.9811,4.084,0.0840,0.0216,3.9785,0.07,-2.52,"measured value minus zero-point and thermal expansion from quasi-harmonic PBE-D3(BJ) phonons (CP2K, this work)"
-Be2C,antifluorite,10x10x10,1000,4.32501,4.3420,0.0256,0.0031,4.3133,0.27,-0.39,"measured value minus zero-point and thermal expansion from quasi-harmonic PBE-D3(BJ) phonons (CP2K, this work)"
-BP,zincblende,6x6x6,1000,4.53521,,,,4.523,0.27,,"Klimeš et al., J. Chem. Phys. 143, 102816 (2015)"
-Si,diamond,6x6x6,1000,5.41956,5.430,0.0090,0.0000,5.421,-0.03,-0.19,"Harl, Schimka, Kresse, Phys. Rev. B 81, 115126 (2010)"
-MgS,rocksalt,8x8x8,2400,5.16385,5.2000,0.0146,0.0139,5.1715,-0.15,-0.7,"measured value minus zero-point and thermal expansion from quasi-harmonic PBE-D3(BJ) phonons (CP2K, this work)"
-KBr,rocksalt,6x6x6,1000,6.55196,6.6000,0.0174,0.0600,6.5225,0.45,-0.73,"measured value minus zero-point and thermal expansion from quasi-harmonic PBE-D3(BJ) phonons (CP2K, this work)"
-RbF,rocksalt,6x6x6,1000,5.61736,5.6520,0.0189,0.0475,5.5856,0.57,-0.61,"measured value minus zero-point and thermal expansion from quasi-harmonic PBE-D3(BJ) phonons (CP2K, this work)"
-RbI,rocksalt,6x6x6,1000,7.29607,7.3420,0.0129,0.0765,7.2526,0.6,-0.63,"measured value minus zero-point and thermal expansion from quasi-harmonic PBE-D3(BJ) phonons (CP2K, this work)"
-CsI,CsCl,6x6x6,1000,4.52177,4.5670,0.0075,0.0684,4.4910,0.69,-0.99,"measured value minus zero-point and thermal expansion from quasi-harmonic PBE-D3(BJ) phonons (CP2K, this work)"
-AgCl,rocksalt,6x6x6,1000,5.5355,5.5500,0.0129,0.0555,5.4816,0.98,-0.26,"measured value minus zero-point and thermal expansion from quasi-harmonic PBE-D3(BJ) phonons (CP2K, this work)"
-CuCl,zincblende,6x6x6,1000,5.41624,5.4200,0.0131,-0.0011,5.4080,0.15,-0.07,"measured value minus zero-point and thermal expansion from quasi-harmonic PBE-D3(BJ) phonons (CP2K, this work)"
-TlBr,CsCl,6x6x6,1000,3.95778,3.9860,0.0096,0.0003,3.9761,-0.46,-0.71,"measured value minus zero-point and thermal expansion from quasi-harmonic PBE-D3(BJ) phonons (CP2K, this work)"
-GaAs,zincblende,6x6x6,1000,5.67377,5.6530,0.0072,0.0061,5.6397,0.6,0.37,"measured value minus zero-point and thermal expansion from quasi-harmonic PBE-D3(BJ) phonons (CP2K, this work)"
-CdTe,zincblende,6x6x6,1000,6.49923,6.4820,0.0060,0.0024,6.4736,0.4,0.27,"measured value minus zero-point and thermal expansion from quasi-harmonic PBE-D3(BJ) phonons (CP2K, this work)"
-AlSb,zincblende,6x6x6,2400,6.15132,6.128,,,,,0.38,no corrected value; deviation from the measured value only
+crystal,lattice_parameter,structure,k_mesh,cutoff_Ry,RPA_A,experiment_A,experiment_without_zero_point_and_thermal_expansion_A,deviation_percent,deviation_from_measured_percent,source_of_corrected_value,final_pressure_deviation_with_space_group_constraint_bar,final_pressure_deviation_without_constraint_bar
+AgBr,a,rocksalt,6x6x6,1000,5.75654,5.7750,5.7116,+0.79,,measured value minus zero-point and thermal expansion from quasi-harmonic PBE-D3(BJ) phonons (CP2K),-0.0,-0.0
+AgCl,a,rocksalt,6x6x6,1000,5.53576,5.5500,5.4816,+0.99,,measured value minus zero-point and thermal expansion from quasi-harmonic PBE-D3(BJ) phonons (CP2K),0.2,0.2
+AlAs,a,zincblende,6x6x6,2400,5.66975,5.6610,5.6506,+0.34,,measured value minus zero-point and thermal expansion from quasi-harmonic PBE-D3(BJ) phonons (CP2K),-0.7,-0.7
+AlP,a,zincblende,6x6x6,2400,5.45544,5.4630,5.4530,+0.04,,measured value minus zero-point and thermal expansion from quasi-harmonic PBE-D3(BJ) phonons (CP2K),-5.3,-5.3
+AlSb,a,zincblende,6x6x6,2400,6.15132,6.128,-,,+0.38,no corrected value,-0.6,-0.6
+Ar,a,fcc,8x8x8,1000,5.29346,5.3100,5.25,+0.83,,"Klimeš et al., J. Chem. Phys. 143, 102816 (2015)",-4.5,-4.5
+BP,a,zincblende,6x6x6,1000,4.53519,-,4.523,+0.27,,"Klimeš et al., J. Chem. Phys. 143, 102816 (2015)",-4.6,-4.6
+Be2C,a,antifluorite,10x10x10,1000,4.32501,4.3420,4.3133,+0.27,,measured value minus zero-point and thermal expansion from quasi-harmonic PBE-D3(BJ) phonons (CP2K),1.5,1.5
+BeS,a,zincblende,8x8x8,1000,4.83917,4.8630,4.8429,-0.08,,measured value minus zero-point and thermal expansion from quasi-harmonic PBE-D3(BJ) phonons (CP2K),0.0,0.0
+CaF2,a,fluorite,6x6x6,1000,5.43761,5.4630,5.4211,+0.30,,measured value minus zero-point and thermal expansion from quasi-harmonic PBE-D3(BJ) phonons (CP2K),0.2,0.2
+CaO,a,rocksalt,8x8x8,1000,4.79246,4.8110,4.7879,+0.10,,measured value minus zero-point and thermal expansion from quasi-harmonic PBE-D3(BJ) phonons (CP2K),1.4,1.4
+CdTe,a,zincblende,6x6x6,1000,6.49923,6.4820,6.4736,+0.40,,measured value minus zero-point and thermal expansion from quasi-harmonic PBE-D3(BJ) phonons (CP2K),-0.5,-0.5
+CsI,a,CsCl,6x6x6,1000,4.52177,4.5670,4.4910,+0.69,,measured value minus zero-point and thermal expansion from quasi-harmonic PBE-D3(BJ) phonons (CP2K),-5.0,-5.0
+CuCl,a,zincblende,6x6x6,1000,5.41621,5.4200,5.4080,+0.15,,measured value minus zero-point and thermal expansion from quasi-harmonic PBE-D3(BJ) phonons (CP2K),-3.9,-3.9
+CuI,a,zincblende,6x6x6,1000,6.04931,6.0540,6.0263,+0.38,,measured value minus zero-point and thermal expansion from quasi-harmonic PBE-D3(BJ) phonons (CP2K),1.0,1.0
+GaAs,a,zincblende,6x6x6,1000,5.67375,5.6530,5.6397,+0.60,,measured value minus zero-point and thermal expansion from quasi-harmonic PBE-D3(BJ) phonons (CP2K),-0.3,-0.3
+InP,a,zincblende,6x6x6,1000,5.87809,5.8690,5.8574,+0.35,,measured value minus zero-point and thermal expansion from quasi-harmonic PBE-D3(BJ) phonons (CP2K),-0.9,-0.9
+KBr,a,rocksalt,6x6x6,1000,6.55196,6.6000,6.5225,+0.45,,measured value minus zero-point and thermal expansion from quasi-harmonic PBE-D3(BJ) phonons (CP2K),0.1,0.1
+Kr,a,fcc,6x6x6,1000,5.66932,5.6400,5.63,+0.70,,"Klimeš et al., J. Chem. Phys. 143, 102816 (2015)",4.0,4.0
+LiCl,a,rocksalt,8x8x8,1000,5.04563,5.1300,5.0521,-0.13,,measured value minus zero-point and thermal expansion from quasi-harmonic PBE-D3(BJ) phonons (CP2K),0.0,0.0
+LiF,a,rocksalt,10x10x10,1000,3.97686,4.0260,3.9693,+0.19,,measured value minus zero-point and thermal expansion from quasi-harmonic PBE-D3(BJ) phonons (CP2K),-0.1,-0.1
+LiH,a,rocksalt,10x10x10,1000,3.98041,4.084,3.9785,+0.05,,measured value minus zero-point and thermal expansion from quasi-harmonic PBE-D3(BJ) phonons (CP2K),6.0,6.0
+Mg2Ge,a,antifluorite,6x6x6,2400,6.34044,6.3900,6.3551,-0.23,,measured value minus zero-point and thermal expansion from quasi-harmonic PBE-D3(BJ) phonons (CP2K),-2.0,-2.0
+Mg2Si,a,antifluorite,6x6x6,2400,6.28932,6.351,-,,-0.97,no corrected value,2.6,2.6
+MgS,a,rocksalt,8x8x8,2400,5.16385,5.2000,5.1715,-0.15,,measured value minus zero-point and thermal expansion from quasi-harmonic PBE-D3(BJ) phonons (CP2K),4.5,4.5
+NaCl,a,rocksalt,6x6x6,2400,5.56798,5.6400,5.5723,-0.08,,measured value minus zero-point and thermal expansion from quasi-harmonic PBE-D3(BJ) phonons (CP2K),0.4,0.4
+NaF,a,rocksalt,8x8x8,2400,4.58368,4.6340,4.5805,+0.07,,measured value minus zero-point and thermal expansion from quasi-harmonic PBE-D3(BJ) phonons (CP2K),0.9,0.9
+Ne,a,fcc,8x8x8,1000,4.31506,4.4600,4.30,+0.35,,"Klimeš et al., J. Chem. Phys. 143, 102816 (2015)",-3.4,-3.4
+PbI2,a,hexagonal layered,6x6x4,1000,4.54293,4.5550,4.5161,+0.59,,measured value minus zero-point and thermal expansion from quasi-harmonic PBE-D3(BJ) phonons (CP2K),1.9,0.8
+PbI2,c,hexagonal layered,6x6x4,1000,7.01828,6.9770,6.9148,+1.50,,measured value minus zero-point and thermal expansion from quasi-harmonic PBE-D3(BJ) phonons (CP2K),1.9,0.8
+PbO_litharge,a,tetragonal layered,6x6x6,1000,4.00976,3.9744,3.9501,+1.51,,measured value minus zero-point and thermal expansion from quasi-harmonic PBE-D3(BJ) phonons (CP2K),6.7,10.5
+PbO_litharge,c,tetragonal layered,6x6x6,1000,4.91814,5.0220,4.9990,-1.62,,measured value minus zero-point and thermal expansion from quasi-harmonic PBE-D3(BJ) phonons (CP2K),6.7,10.5
+PtS2,a,hexagonal layered,8x8x6,1000,3.54130,3.5432,3.5372,+0.12,,measured value minus zero-point and thermal expansion from quasi-harmonic PBE-D3(BJ) phonons (CP2K),-1.9,-3.6
+PtS2,c,hexagonal layered,8x8x6,1000,5.07099,5.0388,4.9982,+1.46,,measured value minus zero-point and thermal expansion from quasi-harmonic PBE-D3(BJ) phonons (CP2K),-1.9,-3.6
+PbS,a,rocksalt,6x6x6,1000,5.93775,5.9360,5.9034,+0.58,,measured value minus zero-point and thermal expansion from quasi-harmonic PBE-D3(BJ) phonons (CP2K),1.0,1.0
+RbF,a,rocksalt,6x6x6,1000,5.61736,5.6520,5.5856,+0.57,,measured value minus zero-point and thermal expansion from quasi-harmonic PBE-D3(BJ) phonons (CP2K),-3.6,-3.6
+RbI,a,rocksalt,6x6x6,1000,7.29607,7.3420,7.2526,+0.60,,measured value minus zero-point and thermal expansion from quasi-harmonic PBE-D3(BJ) phonons (CP2K),0.3,0.3
+Si,a,diamond,6x6x6,1000,5.41956,5.430,5.421,-0.03,,"Harl, Schimka, Kresse, Phys. Rev. B 81, 115126 (2010)",-0.1,-0.1
+SiC,a,zincblende,6x6x6,1000,4.35950,4.358,4.346,+0.31,,"Harl, Schimka, Kresse, Phys. Rev. B 81, 115126 (2010)",-9.9,-9.9
+SnS2,a,hexagonal layered,8x8x4,1000,3.65593,3.6380,3.6255,+0.84,,measured value minus zero-point and thermal expansion from quasi-harmonic PBE-D3(BJ) phonons (CP2K),4.9,8.5
+SnS2,c,hexagonal layered,8x8x4,1000,5.85747,5.8800,5.8552,+0.04,,measured value minus zero-point and thermal expansion from quasi-harmonic PBE-D3(BJ) phonons (CP2K),4.9,8.5
+SnSe2,a,hexagonal layered,8x8x4,1000,3.81872,3.8108,3.7970,+0.57,,measured value minus zero-point and thermal expansion from quasi-harmonic PBE-D3(BJ) phonons (CP2K),-4.3,7.4
+SnSe2,c,hexagonal layered,8x8x4,1000,6.10405,6.1410,-,,-0.60,no corrected value,-4.3,7.4
+SrO,a,rocksalt,8x8x8,1000,5.15807,5.1600,5.1347,+0.46,,measured value minus zero-point and thermal expansion from quasi-harmonic PBE-D3(BJ) phonons (CP2K),3.2,3.2
+SrTiO3,a,perovskite,6x6x6,1000,3.91634,3.9050,3.8912,+0.65,,measured value minus zero-point and thermal expansion from quasi-harmonic PBE-D3(BJ) phonons (CP2K),-1.4,-1.4
+TlBr,a,CsCl,6x6x6,1000,3.95905,3.9860,3.9761,-0.43,,measured value minus zero-point and thermal expansion from quasi-harmonic PBE-D3(BJ) phonons (CP2K),0.2,0.2
+TlCl,a,CsCl,6x6x6,1000,3.80927,3.8340,3.8257,-0.43,,measured value minus zero-point and thermal expansion from quasi-harmonic PBE-D3(BJ) phonons (CP2K),-1.5,-1.5
+Xe,a,fcc,6x6x6,1000,6.17112,6.1300,6.1067,+1.05,,measured value minus zero-point and thermal expansion from quasi-harmonic PBE-D3(BJ) phonons (CP2K),2.0,2.0
+ZnS,a,zincblende,8x8x8,1000,5.40729,5.4090,5.3939,+0.25,,measured value minus zero-point and thermal expansion from quasi-harmonic PBE-D3(BJ) phonons (CP2K),5.7,5.7
+ZnSe,a,zincblende,6x6x6,1000,5.66872,5.6680,5.6530,+0.28,,measured value minus zero-point and thermal expansion from quasi-harmonic PBE-D3(BJ) phonons (CP2K),1.1,1.1
+ZrSe2,a,hexagonal layered,8x8x4,1000,3.75764,3.7980,3.7851,-0.73,,measured value minus zero-point and thermal expansion from quasi-harmonic PBE-D3(BJ) phonons (CP2K),6.0,10.5
+ZrSe2,c,hexagonal layered,8x8x4,1000,6.09797,6.1920,6.1473,-0.80,,measured value minus zero-point and thermal expansion from quasi-harmonic PBE-D3(BJ) phonons (CP2K),6.0,10.5
+black_P,a,orthorhombic layered,6x6x6,1000,3.31377,3.316,3.2984,+0.47,,measured value minus zero-point and thermal expansion from quasi-harmonic PBE-D3(BJ) phonons (CP2K),3.2,19.3
+black_P,b,orthorhombic layered,6x6x6,1000,10.42779,10.484,10.4653,-0.36,,measured value minus zero-point and thermal expansion from quasi-harmonic PBE-D3(BJ) phonons (CP2K),3.2,19.3
+black_P,c,orthorhombic layered,6x6x6,1000,4.37165,4.379,4.3999,-0.64,,measured value minus zero-point and thermal expansion from quasi-harmonic PBE-D3(BJ) phonons (CP2K),3.2,19.3
+h-BN,a,hexagonal layered,10x10x4,1000,2.51668,2.504,2.4982,+0.74,,measured value minus zero-point and thermal expansion from quasi-harmonic PBE-D3(BJ) phonons (CP2K),2.5,22.7
+h-BN,c,hexagonal layered,10x10x4,1000,6.54389,6.661,6.5895,-0.69,,measured value minus zero-point and thermal expansion from quasi-harmonic PBE-D3(BJ) phonons (CP2K),2.5,22.7

@@ -1,13 +1,13 @@
 # CIF file created by CP2K particle_methods:write_final_structure
-data_r3co_AgCl
-_audit_creation_date                  2026-12-04
+data_p17co_AgCl
+_audit_creation_date                  2026-12-06
 _audit_creation_method
 ;
-CP2K version 2026.2 (Development Version) (revision fe4770ad)
-Project name r3co_AgCl
-submitted by eprop2d1@cn1332
-processed in /scratch/hpc-prf-metdyn/eprop2d1_Jan/54_Claude/gw_p43_rpa_rirs_small_cell_full_kp/0142_rpa_benchmark_round1/rpa/b10co_otus
-generated at 2026-12-04 23:04:26.926
+CP2K version 2026.2 (Development Version) (revision be31fa7)
+Project name p17co_AgCl
+submitted by eprop2d1@n2lcn0152
+processed in /scratch/hpc-prf-metdyn/eprop2d1_Jan/54_Claude/gw_p43_rpa_rirs_small_cell_full_kp/0142_rpa_benchmark_round1/rpa/b10co
+generated at 2026-12-06 14:32:54.647
   -*WARNING*-  -*WARNING*-  -*WARNING*-  -*WARNING*-  -*WARNING*-  -*WARNING*- 
  WARNING| the lines enclosed in between -*WARNING*- contain metadata
  WARNING| provided in a tentative format for the newly implemented
@@ -26,23 +26,23 @@ generated at 2026-12-04 23:04:26.926
  - Keep initial cell symmetry during optimization: FALSE
  - Keep initial cell volume during optimization: FALSE
  - Final cell vectors A, B, C by rows [angstrom]:
-          0.0000000000        2.7677510123        2.7677510123
-          2.7677510123        0.0000000000        2.7677510123
-          2.7677510123        2.7677510123        0.0000000000
+          0.0000000000        2.7678811187        2.7678811187
+          2.7678811187       -0.0000000000        2.7678811187
+          2.7678811187        2.7678811187        0.0000000000
  -*WARNING*- -*WARNING*- -*WARNING*- -*WARNING*- -*WARNING*- -*WARNING*- 
 ;
 
 _symmetry_space_group_name_H-M             'P 1'
-_cell_length_a                        3.91419102
-_cell_length_b                        3.91419102
-_cell_length_c                        3.91419102
+_cell_length_a                        3.91437502
+_cell_length_b                        3.91437502
+_cell_length_c                        3.91437502
 _cell_angle_alpha                    60.00000000
 _cell_angle_beta                     60.00000000
 _cell_angle_gamma                    60.00000000
 _symmetry_Int_Tables_number                    1
 _chemical_formula_structural       'Ag1 Cl1'
 _chemical_formula_sum              'Ag1 Cl1'
-_cell_volume                         42.40441249
+_cell_volume                         42.41039281
 _cell_formula_units_Z                          1
 loop_
  _symmetry_equiv_pos_site_id

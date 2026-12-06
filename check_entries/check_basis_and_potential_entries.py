@@ -33,17 +33,19 @@ def new_pot_name(el, old):
 
 bad = 0
 for inp in sorted(glob.glob('crystals/*/*.inp')):
-    d = os.path.dirname(inp); txt = open(inp).read()
-    bfile = re.search(r'BASIS_SET_FILE_NAME\s+(\S+)', txt).group(1)
+    d = os.path.dirname(inp); txt = open(inp).read().replace('"', '')
+    bfiles = re.findall(r'BASIS_SET_FILE_NAME\s+(\S+)', txt)
     pfiles = re.findall(r'POTENTIAL_FILE_NAME\s+(\S+)', txt)
-    old_b = read_blocks(f'files_used_in_the_runs/{bfile}')
+    old_b = {}
+    for bfile in reversed(bfiles):  # CP2K takes an entry from the first file in which it finds it
+        old_b.update(read_blocks(f'files_used_in_the_runs/{bfile}'))
     for kind in re.findall(r'&KIND\s+(\S+)(.*?)&END KIND', txt, re.S):
         el = kind[0]; body = kind[1]
         bname = re.search(r'BASIS_SET\s+(?:ORB\s+)?(\S+)', body).group(1)
         pot = re.search(r'POTENTIAL\s+(.+)', body).group(1).split()
         pold = pot[-1] if pot[0].upper() != 'ALL' or len(pot) > 1 else 'ALL'
         pfile = 'ALL_POTENTIALS' if pot[0].upper() == 'ALL' else 'POTENTIAL_GTH_HF_REV'
-        okb = old_b[(el, bname.upper())] == new_basis.get((el, bname.upper()))
+        okb = old_b[(el, bname.upper())] == new_basis.get((el, bname.upper().replace('-B010', '')))  # QZ-RPA-AE-b010: test name of QZ-RPA-AE
         if pfile == 'ALL_POTENTIALS':
             okp = 'AE'  # bare Coulomb: format checked in the name test
         else:

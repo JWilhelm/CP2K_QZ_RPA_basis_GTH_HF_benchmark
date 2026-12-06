@@ -1,13 +1,13 @@
 # CIF file created by CP2K particle_methods:write_final_structure
-data_r3co_TlBr
-_audit_creation_date                  2026-12-04
+data_p17co_TlBr
+_audit_creation_date                  2026-12-06
 _audit_creation_method
 ;
-CP2K version 2026.2 (Development Version) (revision fe4770ad)
-Project name r3co_TlBr
-submitted by eprop2d1@cn1236
-processed in /scratch/hpc-prf-metdyn/eprop2d1_Jan/54_Claude/gw_p43_rpa_rirs_small_cell_full_kp/0142_rpa_benchmark_round1/rpa/b10co_otus
-generated at 2026-12-04 22:39:06.089
+CP2K version 2026.2 (Development Version) (revision be31fa7)
+Project name p17co_TlBr
+submitted by eprop2d1@n2lcn0147
+processed in /scratch/hpc-prf-metdyn/eprop2d1_Jan/54_Claude/gw_p43_rpa_rirs_small_cell_full_kp/0142_rpa_benchmark_round1/rpa/b10co
+generated at 2026-12-06 14:48:39.576
   -*WARNING*-  -*WARNING*-  -*WARNING*-  -*WARNING*-  -*WARNING*-  -*WARNING*- 
  WARNING| the lines enclosed in between -*WARNING*- contain metadata
  WARNING| provided in a tentative format for the newly implemented
@@ -26,23 +26,23 @@ generated at 2026-12-04 22:39:06.089
  - Keep initial cell symmetry during optimization: FALSE
  - Keep initial cell volume during optimization: FALSE
  - Final cell vectors A, B, C by rows [angstrom]:
-          3.9577781526        0.0000000000        0.0000000000
-          0.0000000000        3.9577781526        0.0000000000
-          0.0000000000        0.0000000000        3.9577781526
+          3.9590482234        0.0000000000        0.0000000000
+          0.0000000000        3.9590482234        0.0000000000
+          0.0000000000        0.0000000000        3.9590482234
  -*WARNING*- -*WARNING*- -*WARNING*- -*WARNING*- -*WARNING*- -*WARNING*- 
 ;
 
 _symmetry_space_group_name_H-M             'P 1'
-_cell_length_a                        3.95777815
-_cell_length_b                        3.95777815
-_cell_length_c                        3.95777815
+_cell_length_a                        3.95904822
+_cell_length_b                        3.95904822
+_cell_length_c                        3.95904822
 _cell_angle_alpha                    90.00000000
 _cell_angle_beta                     90.00000000
 _cell_angle_gamma                    90.00000000
 _symmetry_Int_Tables_number                    1
 _chemical_formula_structural       'Tl1 Br1'
 _chemical_formula_sum              'Tl1 Br1'
-_cell_volume                         61.99466827
+_cell_volume                         62.05437062
 _cell_formula_units_Z                          1
 loop_
  _symmetry_equiv_pos_site_id
